@@ -146,7 +146,7 @@ class InflammationViews {
                 chrome.storage.local.set({ inflammations: this.datas });
             }
 
-            index = this.items.findIndex(item => item = sender);
+            index = this.items.findIndex(item => item == sender);
             if (index >= 0) {
                 this.items.splice(index, 1);
             }
